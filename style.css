@@ -1,0 +1,25 @@
+:root{--b:#6b3f1d;--r:#a63d2f;--g:#4a6b3a;--bg:#f6ecd9;--c:#fffaf0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Noto Serif TC","PMingLiU",serif;background:var(--bg);color:#3b2a1a;line-height:1.8}
+nav{background:var(--b);position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:12px 20px;flex-wrap:wrap;gap:6px}
+nav b{color:#f6d9a0;font-size:1.3rem;letter-spacing:.1em}
+nav a{color:#fff;text-decoration:none;margin-left:16px}
+nav a:hover{color:#f6d9a0}
+.hero{min-height:420px;display:flex;align-items:center;padding:40px 20px;background:linear-gradient(90deg,rgba(60,30,10,.7),rgba(60,30,10,.1)),url(drying.jpg) 75% center/cover;color:#fff}
+.hero div{max-width:960px;margin:0 auto;width:100%}
+.hero h1{font-size:2.4rem;letter-spacing:.15em}
+.hero p{margin-top:10px;font-size:1.15rem}
+.btn{display:inline-block;margin-top:20px;background:var(--r);color:#fff;padding:12px 28px;border-radius:6px;text-decoration:none;font-weight:700}
+.wrap{max-width:960px;margin:0 auto;padding:44px 20px}
+h2{text-align:center;color:var(--b);font-size:1.6rem;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:var(--c);border:2px solid #e2cfa5;border-radius:10px;padding:22px}
+.card h3{color:var(--b)}
+.pic{height:140px;background:#ead9b0;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#8a7350;margin-bottom:14px}
+.price{color:var(--r);font-weight:700;margin-top:8px}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;align-items:center}
+.split img{width:100%;border-radius:10px;border:3px solid #e2cfa5}
+.map{height:280px;background:#ead9b0;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#8a7350;margin:20px 0}
+.map iframe{width:100%;height:100%;border:0;border-radius:10px}
+.line{position:fixed;right:16px;bottom:16px;background:#06c755;color:#fff;padding:12px 20px;border-radius:30px;text-decoration:none;font-weight:700;box-shadow:0 3px 10px rgba(0,0,0,.3)}
+footer{background:var(--b);color:#f6d9a0;text-align:center;padding:24px;font-size:.9rem}
